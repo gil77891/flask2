@@ -3,8 +3,8 @@ import os
 import telebot
 import requests
 
-bot_aux = os.getenv("BOT_AUX_TOKEN")
-bot = telebot.TeleBot(bot_aux)
+#bot_aux = os.getenv("BOT_AUX_TOKEN")
+#bot = telebot.TeleBot(bot_aux)
 
 app = Flask(__name__)
 
@@ -28,7 +28,7 @@ def index():
       pass
     #return jsonify(success=True)
     #return jsonify({"Choo Choo": "Welcome to your Flask app 🚅"})
-    bot.send_message("556068392", "code: " + code + "\nstate: " + state)
+    #bot.send_message("556068392", "code: " + code + "\nstate: " + state)
     return jsonify({"code": code, "state": state})
 
 @app.route("/asaas", methods=['POST'])
